@@ -1,0 +1,14 @@
+# Take input from the user 
+rows = int(input("Please enter the total number of rows: ")) 
+number = 1 # Initialise by 1
+
+print ("Floyed Triangle") 
+# Outer loop for number of rows
+for i in range(1, rows + 1):
+    # Inner loop for numbers of coloumns
+    for j in range(1, i + 1): 
+        # Display the result
+        print (number, end = ' ') 
+        number = number + 1
+    print()
+
